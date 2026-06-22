@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="HippoStores Suite">
+
+    <test name="Home Page Tests">
+
+        <classes>
+
+            <class name="testcases.HomePageTest"/>
+             
+        </classes>
+
+    </test>
+    
+      <test name="Product Page Tests">
+
+        <classes>
+            <class name="testcases.ProductPageTest"/>
+        </classes>
+
+    </test>
+
+
+</suite>
