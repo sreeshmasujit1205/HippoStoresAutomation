@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-22T14:53:54 IST" name="HippoStores Suite" finished-at="2026-06-22T14:54:19 IST" duration-ms="24904">
+    <groups>
+    </groups>
+    <test started-at="2026-06-22T14:53:54 IST" name="Home Page Tests" finished-at="2026-06-22T14:54:19 IST" duration-ms="24904">
+      <class name="testcases.ProductPageTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testcases.ProductPageTest@5fe94a96]" started-at="2026-06-22T14:54:12 IST" name="setup" finished-at="2026-06-22T14:54:18 IST" duration-ms="6881" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyProductPageTitle()[pri:0, instance:testcases.ProductPageTest@5fe94a96]" started-at="2026-06-22T14:54:18 IST" name="verifyProductPageTitle" finished-at="2026-06-22T14:54:18 IST" duration-ms="19" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductPageTitle -->
+        <test-method signature="verifyProductPageURL()[pri:0, instance:testcases.ProductPageTest@5fe94a96]" started-at="2026-06-22T14:54:18 IST" name="verifyProductPageURL" finished-at="2026-06-22T14:54:18 IST" duration-ms="9" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductPageURL -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.ProductPageTest@5fe94a96]" started-at="2026-06-22T14:54:18 IST" name="tearDown" finished-at="2026-06-22T14:54:19 IST" duration-ms="227" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testcases.ProductPageTest -->
+      <class name="testcases.HomePageTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testcases.HomePageTest@3e694b3f]" started-at="2026-06-22T14:53:54 IST" name="setup" finished-at="2026-06-22T14:54:11 IST" duration-ms="17145" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyCurrentURL()[pri:0, instance:testcases.HomePageTest@3e694b3f]" started-at="2026-06-22T14:54:11 IST" name="verifyCurrentURL" finished-at="2026-06-22T14:54:11 IST" duration-ms="51" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCurrentURL -->
+        <test-method signature="verifyHomePageTitle()[pri:0, instance:testcases.HomePageTest@3e694b3f]" started-at="2026-06-22T14:54:11 IST" name="verifyHomePageTitle" finished-at="2026-06-22T14:54:11 IST" duration-ms="17" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyHomePageTitle -->
+        <test-method signature="verifyPageContainsHippo()[pri:0, instance:testcases.HomePageTest@3e694b3f]" started-at="2026-06-22T14:54:11 IST" name="verifyPageContainsHippo" finished-at="2026-06-22T14:54:11 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPageContainsHippo -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.HomePageTest@3e694b3f]" started-at="2026-06-22T14:54:11 IST" name="tearDown" finished-at="2026-06-22T14:54:12 IST" duration-ms="464" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testcases.HomePageTest -->
+    </test> <!-- Home Page Tests -->
+  </suite> <!-- HippoStores Suite -->
+</testng-results>
