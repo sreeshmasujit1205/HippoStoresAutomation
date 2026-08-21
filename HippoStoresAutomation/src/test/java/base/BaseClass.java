@@ -1,46 +1,45 @@
 package base;
-import java.time.Duration;
 
 import org.openqa.selenium.WebDriver;
+import utilities.ConfigReader;
 import org.openqa.selenium.chrome.ChromeDriver;
-import org.testng.annotations.BeforeMethod;
-import org.testng.annotations.AfterClass;
 import org.testng.annotations.AfterMethod;
-import org.testng.annotations.BeforeClass;
-
-import io.github.bonigarcia.wdm.WebDriverManager;
+import org.testng.annotations.BeforeMethod;
 
 public class BaseClass {
-	
-	public WebDriver driver;
-	
-	@BeforeClass
-	public void setup() {
-		
-		System.out.println("++++++++++++++++++++++BeforeMethod++++++++++++++++++++++");
-		
-		System.out.println("Browser Launch Started");
-		WebDriverManager.chromedriver().setup();
-		driver = new ChromeDriver();
-		driver.manage().window().maximize();
-		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
-		driver.get("https://www.indiamart.com/hippohomes/");
-		System.out.println("URL Opened");
-		
-}
-	
-	@AfterClass
-	public void tearDown() {
-		System.out.println("AfterMethod");
-		if (driver != null) {
+
+    // Driver can be accessed by child test classes
+    protected WebDriver driver;
+
+    @BeforeMethod
+    public void setup() {
+
+    	// Load config file
+        ConfigReader.loadConfig();
+
+        // Read browser from config.properties
+        String browser = ConfigReader.getProperty("browser");
+
+        // Launch Chrome
+        if (browser.equalsIgnoreCase("chrome")) {
+
+            driver = new ChromeDriver();}
+        
+        
+        driver.manage().window().maximize();
+
+        // Read URL from config.properties
+        driver.get(ConfigReader.getProperty("baseUrl"));
+    }
+        
+        
+
+    @AfterMethod
+    public void tearDown() {
+
+        // Close browser after test execution
+        if (driver != null) {
             driver.quit();
         }
-		
-		
-		
-	}
-	
-	
-	
-
+    }
 }
