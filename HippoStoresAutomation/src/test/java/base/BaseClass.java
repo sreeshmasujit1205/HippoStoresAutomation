@@ -31,6 +31,12 @@ public class BaseClass {
         // Read URL from config.properties
         driver.get(ConfigReader.getProperty("baseUrl"));
     }
+    
+    public WebDriver getDriver() {
+    	
+    	return driver;
+    	
+    }
         
         
 

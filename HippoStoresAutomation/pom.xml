@@ -21,6 +21,9 @@
             <scope>test</scope>
         </dependency>
         
+        
+     <!-- Logging -->     
+        
         <dependency>
     <groupId>org.slf4j</groupId>
     <artifactId>slf4j-simple</artifactId>
@@ -28,13 +31,58 @@
     <scope>test</scope>
 </dependency>
 
+
+  <!-- WebDriver Manager -->
 <dependency>
     <groupId>io.github.bonigarcia</groupId>
     <artifactId>webdrivermanager</artifactId>
     <version>5.9.2</version>
 </dependency>
 
+
+<!-- Apache POI for Excel -->
+<dependency>
+    <groupId>org.apache.poi</groupId>
+    <artifactId>poi-ooxml</artifactId>
+    <version>5.5.1</version>
+</dependency>
+
+
+<!-- Extent Reports -->
+<dependency>
+    <groupId>com.aventstack</groupId>
+    <artifactId>extentreports</artifactId>
+    <version>5.1.2</version>
+</dependency>
+
     </dependencies>
+    <build>
+
+    <plugins>
+
+        <plugin>
+
+            <groupId>org.apache.maven.plugins</groupId>
+
+            <artifactId>maven-surefire-plugin</artifactId>
+
+            <version>3.5.4</version>
+
+            <configuration>
+
+                <suiteXmlFiles>
+
+                    <suiteXmlFile>testng.xml</suiteXmlFile>
+
+                </suiteXmlFiles>
+
+            </configuration>
+
+        </plugin>
+
+    </plugins>
+
+</build>
   
   
 </project>

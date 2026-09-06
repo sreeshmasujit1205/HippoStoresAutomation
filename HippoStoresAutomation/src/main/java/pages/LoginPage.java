@@ -16,7 +16,8 @@ public class LoginPage {
 	            By.xpath("//form[@action='/login']//button[text()='Login']");
 	 By errorMessage =
 	            By.xpath("//form[@action='/login']//p");
-
+	 By loginPageHeading =
+		        By.xpath("//h2[text()='Login to your account']");
 	 
 	 
 	 
@@ -48,6 +49,13 @@ public class LoginPage {
 	    }
 	    public String getErrorMessage() {
 	        return driver.findElement(errorMessage).getText();
+	    }
+	    
+	    public boolean isLoginPageDisplayed() {
+
+	        return WaitUtils
+	                .waitForVisibility(driver, loginPageHeading)
+	                .isDisplayed();
 	    }
 
 }

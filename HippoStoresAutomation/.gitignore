@@ -1,7 +1,22 @@
+# Maven build files
 target/
+
+# TestNG generated reports
 test-output/
+
+# Extent Reports
+reports/
+
+# Test screenshots
+screenshots/
+
+# Log files
 *.log
 
+# Eclipse files
 .classpath
 .project
 .settings/
+
+# Excel file containing test credentials
+src/test/resources/testdata/LoginData.xlsx
